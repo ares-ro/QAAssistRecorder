@@ -1,0 +1,2 @@
+[*.{cs,xaml,csproj,slnx,md}]
+end_of_line = crlf
