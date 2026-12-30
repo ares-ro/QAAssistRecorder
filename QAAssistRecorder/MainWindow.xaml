@@ -194,7 +194,7 @@
                                             <ColumnDefinition Width="Auto" />
                                         </Grid.ColumnDefinitions>
                                         <TextBox x:Name="BitrateInput" Style="{StaticResource NumberField}"
-                                                 Text="5000000" Tag="bps" ToolTip="bps 단위의 양의 정수를 입력하세요. 최대 999000000 bps (999 Mbps)"
+                                                 Text="8000000" Tag="bps" ToolTip="bps 단위의 양의 정수를 입력하세요. 최대 999999999 bps"
                                                  Loaded="UpdateBitrateDisplay" />
                                         <Border Grid.Column="1" Margin="0,8" Padding="12,0"
                                                 BorderThickness="1,0,0,0" BorderBrush="{StaticResource ControlDividerBrush}">

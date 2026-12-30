@@ -14,7 +14,7 @@ namespace QAAssistRecorder;
 
 public partial class MainWindow
 {
-    private const int MaximumBitrate = 999_000_000;
+    private const int MaximumBitrate = 999_999_999;
     private const int MaximumFrameRate = 999;
 
     private bool updatingTargets;
